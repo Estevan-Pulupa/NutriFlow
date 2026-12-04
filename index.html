@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início | NutriFlow</title>
+  <meta name="description" content="Atendimento e agendamento nutricional presencial e online.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>NutriFlow<small>Nutrição • CRN-3 00000</small></span>
+      </a>
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços/Planos</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="agendamento.html" class="menu-destaque">Meu Agendamento <span id="contador">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container duas-colunas">
+        <div>
+          <p class="selo">Atendimento presencial e online</p>
+          <h1>Comer bem pode ser leve, gostoso e possível na sua rotina.</h1>
+          <p class="hero-texto">Planos alimentares feitos para a sua vida, sem dietas radicais e sem culpa. Escolha o serviço, o melhor horário e agende em poucos minutos.</p>
+          <div class="botoes">
+            <a href="servicos.html" class="botao">Ver serviços</a>
+            <a href="agenda.html" class="botao botao-contorno">Consultar agenda</a>
+          </div>
+        </div>
+        <img src="img/prato.svg" alt="Ilustração de um prato colorido com vegetais" class="hero-imagem">
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>NutriFlow</strong> • Dra. Marina Alves • CRN-3 00000</p>
+      <p>Projeto acadêmico da disciplina de Criação de Sites. Profissional, registro e valores fictícios.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/comum.js"></script>
+</body>
+</html>

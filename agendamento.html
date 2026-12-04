@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu agendamento | NutriFlow</title>
+  <meta name="description" content="Atendimento e agendamento nutricional presencial e online.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>NutriFlow<small>Nutrição • CRN-3 00000</small></span>
+      </a>
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços/Planos</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="agendamento.html" aria-current="page" class="menu-destaque">Meu Agendamento <span id="contador">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="meu-agendamento" class="secao secao-clara">
+      <div class="container estreito">
+        <h1 class="titulo">Meu agendamento</h1>
+        <p class="subtitulo">Confira os serviços, ajuste a quantidade e finalize.</p>
+        <div class="painel">
+          <div id="resumo"></div>
+          <p class="linha-data" id="resumoData"></p>
+          <p class="total">Total <strong id="total">R$ 0,00</strong></p>
+          <p class="erro" id="erroResumo" role="alert"></p>
+          <button class="botao botao-cheio" id="botaoFinalizar">Finalizar agendamento</button>
+        </div>
+
+        <form class="painel" id="formulario" novalidate hidden>
+          <h3>Dados do paciente</h3>
+          <p class="aviso">Site de demonstração: use apenas dados fictícios.</p>
+          <label>Nome completo
+            <input type="text" id="nome" autocomplete="name">
+          </label>
+          <label>CPF
+            <input type="text" id="cpf" inputmode="numeric" placeholder="000.000.000-00" maxlength="14">
+          </label>
+          <div class="grade-2">
+            <label>WhatsApp
+              <input type="tel" id="whatsapp" placeholder="(11) 90000-0000" maxlength="15">
+            </label>
+            <label>E-mail
+              <input type="email" id="email" placeholder="voce@exemplo.com">
+            </label>
+          </div>
+          <label>Objetivo principal
+            <select id="objetivo">
+              <option value="">Selecione...</option>
+              <option>Emagrecimento</option>
+              <option>Ganho de massa muscular</option>
+              <option>Reeducação alimentar</option>
+              <option>Desempenho esportivo</option>
+              <option>Controle de condição de saúde</option>
+              <option>Outro</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>Forma de pagamento</legend>
+            <div class="pagamentos">
+              <label><input type="radio" name="pagamento" value="debito"> Cartão de Débito</label>
+              <label><input type="radio" name="pagamento" value="credito"> Cartão de Crédito</label>
+              <label><input type="radio" name="pagamento" value="pix"> PIX</label>
+            </div>
+          </fieldset>
+
+          <div id="areaCartao" hidden>
+            <label>Número do cartão (fictício)
+              <input type="text" id="cartao" inputmode="numeric" placeholder="0000 0000 0000 0000" maxlength="19" autocomplete="off">
+            </label>
+            <div class="grade-2">
+              <label>Validade
+                <input type="text" id="validade" placeholder="MM/AA" maxlength="5" autocomplete="off">
+              </label>
+              <label>CVV
+                <input type="text" id="cvv" inputmode="numeric" placeholder="000" maxlength="3" autocomplete="off">
+              </label>
+            </div>
+            <label id="areaParcelas" hidden>Parcelamento
+              <select id="parcelas"></select>
+            </label>
+          </div>
+
+          <div id="areaPix" class="pix" hidden>
+            <p>Código PIX de demonstração (não realiza pagamento):</p>
+            <code id="codigoPix">PIX-SIMULADO-NUTRIFLOW-0000</code>
+            <button type="button" class="botao botao-contorno" id="copiarPix">Copiar código</button>
+          </div>
+
+          <p class="erro" id="erroForm" role="alert"></p>
+          <button type="submit" class="botao botao-cheio">Confirmar agendamento</button>
+        </form>
+
+        <div class="painel comprovante" id="comprovante" tabindex="-1" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>NutriFlow</strong> • Dra. Marina Alves • CRN-3 00000</p>
+      <p>Projeto acadêmico da disciplina de Criação de Sites. Profissional, registro e valores fictícios.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/comum.js"></script>
+  <script src="js/agendamento.js"></script>
+</body>
+</html>

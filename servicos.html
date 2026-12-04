@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços e planos | NutriFlow</title>
+  <meta name="description" content="Atendimento e agendamento nutricional presencial e online.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>NutriFlow<small>Nutrição • CRN-3 00000</small></span>
+      </a>
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html" aria-current="page">Serviços/Planos</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="agendamento.html" class="menu-destaque">Meu Agendamento <span id="contador">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="servicos" class="secao secao-clara">
+      <div class="container">
+        <h1 class="titulo">Serviços e planos</h1>
+        <p class="subtitulo">Escolha uma categoria, veja os detalhes e adicione ao seu agendamento.</p>
+        <div class="filtros" id="filtros"></div>
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>NutriFlow</strong> • Dra. Marina Alves • CRN-3 00000</p>
+      <p>Projeto acadêmico da disciplina de Criação de Sites. Profissional, registro e valores fictícios.</p>
+    </div>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modalTitulo">
+    <button class="fechar" id="fecharModal" aria-label="Fechar">×</button>
+    <div id="modalConteudo"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/comum.js"></script>
+  <script src="js/servicos.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre | NutriFlow</title>
+  <meta name="description" content="Atendimento e agendamento nutricional presencial e online.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>NutriFlow<small>Nutrição • CRN-3 00000</small></span>
+      </a>
+      <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" aria-current="page">Sobre</a>
+        <a href="servicos.html">Serviços/Planos</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="agendamento.html" class="menu-destaque">Meu Agendamento <span id="contador">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" class="secao">
+      <div class="container duas-colunas sobre">
+        <!-- Para usar uma foto real: salve em img/ e troque o src abaixo -->
+        <img src="img/nutricionista.svg" alt="Retrato ilustrativo da Dra. Marina Alves" class="foto">
+        <div>
+          <h1 class="titulo">Dra. Marina Alves</h1>
+          <p class="registro">Nutricionista • CRN-3 00000 (registro fictício)</p>
+          <p>Acredito que alimentação saudável é aquela que cabe na vida real. Por isso, cada atendimento começa ouvindo a sua história, seus gostos e seus objetivos.</p>
+          <h3>Formação acadêmica</h3>
+          <ul class="lista">
+            <li>Graduação em Nutrição</li>
+            <li>Pós-graduação em Nutrição Clínica</li>
+            <li>Especialização em Nutrição Esportiva</li>
+          </ul>
+          <h3>Abordagem nutricional</h3>
+          <p>Reeducação alimentar baseada em evidências, comportamento alimentar e metas graduais.</p>
+          <div class="diferenciais">
+            <div><strong>🥗 Plano individual</strong>Adaptado à sua rotina e orçamento.</div>
+            <div><strong>💬 Suporte próximo</strong>Dúvidas respondidas entre as consultas.</div>
+            <div><strong>📈 Acompanhamento</strong>Evolução avaliada a cada retorno.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>NutriFlow</strong> • Dra. Marina Alves • CRN-3 00000</p>
+      <p>Projeto acadêmico da disciplina de Criação de Sites. Profissional, registro e valores fictícios.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/comum.js"></script>
+</body>
+</html>
